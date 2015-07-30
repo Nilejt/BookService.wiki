@@ -1,0 +1,1 @@
+Lab seeking to create familiarity with WebAPI and its implementations. When using webApi with MVC, the program automatically compiles a value controller along with a WebApi folder that mimics the Route config folder in some ways. 
