@@ -1,1 +1,3 @@
 Lab seeking to create familiarity with WebAPI and its implementations. When using webApi with MVC, the program automatically compiles a value controller along with a WebApi folder that mimics the Route config folder in some ways. 
+
+Following commit involved creating new models and the accompanying controllers. The controllers (Authors/BooksController) allow the information in the model classes (Author and Books) to have query-able data. The information stored will be ID (key for the books), author, title, genre and price. The program will only have one database referred from the BookServiceContext model. 
